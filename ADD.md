@@ -4,7 +4,7 @@ Se nos presentan las historias de usuario [[HU1]](https://github.com/T-ASAPP/T-a
 
 La decisión más meditada que se ha tomado, que ha sido la del lenguaje, ha conllevado un debate que giraba principalmente acerca del conocimiento de los distintos miembros del equipo de los distintos lenguajes de programación, a la vez que analizábamos cuál era más útil en base a las necesidades que planteaba en una primera instancia las HU. Esta decisión podría conllevar ciertos riesgos, como el bloqueo, retraso o la lentitud en el desarrollo de ciertas tareas por el no conocimiento y la adaptación a este "nuevo" lenguaje para la mayor parte del grupo, pero a su vez este mismo riesgo pesaba como una cuestión positiva por el mayor aprendizaje que conlleva este proceso.
 
-En el momento actual nos encontramos con la MS0, que consiste en modular los problemas de la HU1 y la HU2. Esta cuestión principalmente lo que conlleva es general la primera estructura de nuestro programa, donde se han modulado los principales objetos valor y la relación entre los mismos. 
+En el momento actual nos encontramos con la MS0, que consiste en modular los problemas de la HU1 y la HU2. Esta cuestión principalmente lo que conlleva es generar la primera estructura de nuestro programa, donde se han modulado los principales objetos valor y la relación entre los mismos. 
 
 En este caso, la principal estructura se basaba en entender lo que era una receta, que es quizás el objeto valor principal sobre el que trabajamos. Una receta a su vez se compone de dos partes principales, la lista de ingredientes (con sus cantidades correspondientes), y la lista de la preparación (con los ingredientes que se usa en los distintos pasos).
 
@@ -12,7 +12,6 @@ Por otro lado, desarrollamos la entidad del programa, que en este caso definimos
 
 En cuanto al lenguaje, seguimos la guía de estilo PEP 8, que establece las convenciones y recomendaciones para escribir código Python de manera consistente y legible. Estas son los puntos que consideramos más relevantes para el desarrollo de nuestro código:
 
-> 1. Indentación: Utilizar 4 espacios por nivel de indentación en lugar de tabulaciones.
 > 2. Longitud de línea: Limitar las líneas de código a 79 caracteres para una fácil lectura.
 > 3. Nombres de variables: Usar minúsculas para los nombres de variables y separar palabras con guiones bajos (snake_case).
 > 4. Nombres de clases: Usar CamelCase para los nombres de clases.
