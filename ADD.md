@@ -12,7 +12,7 @@ Por otro lado, desarrollamos la entidad del programa, que en este caso definimos
 
 En cuanto al lenguaje, seguimos la guía de estilo PEP 8, que establece las convenciones y recomendaciones para escribir código Python de manera consistente y legible. Estas son los puntos que consideramos más relevantes para el desarrollo de nuestro código:
 
-> 2. Longitud de línea: Limitar las líneas de código a 79 caracteres para una fácil lectura.
-> 3. Nombres de variables: Usar minúsculas para los nombres de variables y separar palabras con guiones bajos (snake_case).
-> 4. Nombres de clases: Usar CamelCase para los nombres de clases.
-> 5. Constantes: Escribir constantes en mayúsculas con guiones bajos.
+> 1. Longitud de línea: Limitar las líneas de código a 79 caracteres para una fácil lectura.
+> 2. Nombres de variables: Usar minúsculas para los nombres de variables y separar palabras con guiones bajos (snake_case).
+> 3. Nombres de clases: Usar CamelCase para los nombres de clases.
+> 4. Constantes: Escribir constantes en mayúsculas con guiones bajos.
